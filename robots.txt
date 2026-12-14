@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abdulazizaboetaky.github.io/almanarh/sitemap.xml
